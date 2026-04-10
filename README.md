@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+---
+title: Quadrant Chart Tool
+emoji: 📊
+colorFrom: indigo
+colorTo: slate
+sdk: docker
+app_port: 7860
+pinned: false
+---
 
-# Run and deploy your AI Studio app
+# Quadrant Chart Tool
 
-This contains everything you need to run your app locally.
+A professional tool for visualizing campaign performance data in a quadrant chart format.
 
-View your app in AI Studio: https://ai.studio/apps/93231555-9e1d-45e8-aa4e-490db484e57a
+## Deployment on Hugging Face Spaces
 
-## Run Locally
+This project is configured to run as a Docker space on Hugging Face.
 
-**Prerequisites:**  Node.js
+1. Create a new Space on Hugging Face.
+2. Select **Docker** as the SDK.
+3. Upload all files from this project.
+4. The `Dockerfile` will automatically build and serve the application on port 7860.
 
+## Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Excel Support:** Upload `.xlsx` or `.xls` files.
+- **Dynamic Axes:** Choose any numeric column for X and Y axes.
+- **Multi-select Grouping:** Generate separate charts for different categories (e.g., Platform + Category).
+- **Point Interaction:** Click points to change colors or remove them.
+- **Point Size:** Scale points based on a third metric (e.g., Spend).
+- **Export:** Copy charts to clipboard or save as PNG.
